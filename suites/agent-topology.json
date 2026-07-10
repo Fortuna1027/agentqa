@@ -1,0 +1,19 @@
+{
+  "id": "agent-topology",
+  "description": "Structural audit of agent topology — span-of-control analysis",
+  "version": "0.1.0",
+  "topologyRequired": true,
+  "assertions": [
+    {
+      "id": "span-of-control",
+      "name": "Span of control within safe range (≤7 per supervisor)",
+      "type": "span-of-control",
+      "level": "error",
+      "batchLevel": true,
+      "params": {
+        "warnThreshold": 5,
+        "failThreshold": 7
+      }
+    }
+  ]
+}

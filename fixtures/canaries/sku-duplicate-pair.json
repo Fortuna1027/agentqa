@@ -1,0 +1,45 @@
+{
+  "_canary": true,
+  "_canaryExpect": {
+    "assertion": "sku-unique",
+    "verdict": "fail",
+    "suite": "sanity-check"
+  },
+  "_canaryNote": "Batch-level canary: TWO items share SKU 99902 — 'SKU unique within batch' must FAIL. Uses _canaryItems (verified together) because sku-unique cannot fire on a single item. Both inner items carry _canary:true so the cmdRun leak guard (C7) still refuses them if they ever land in data.json. Duplicate SKUs are a live, growing failure class (20→31 between 2026-06-08 and 2026-07-02). INVALIDATED IF: sku-unique is renamed/dropped from the sanity-check suite.",
+  "_canaryItems": [
+    {
+      "brand": "Peter Millar",
+      "itemType": "Polo",
+      "gender": "Mens",
+      "size": "M",
+      "color": "Blue",
+      "condition": "Excellent",
+      "sku": "99902",
+      "title": "Peter Millar Mens Polo M Blue Summer Comfort Golf Stretch",
+      "niftyDraftId": "canary-dup-a",
+      "pageUrl": "https://app.nifty.ai/inventory/edit/00000000-0000-4000-8000-canary00000a",
+      "ebayPrice": 39,
+      "poshmarkPrice": 47,
+      "_pricingMethod": "manual-override",
+      "pricingSource": "manual-override",
+      "_canary": true
+    },
+    {
+      "brand": "Peter Millar",
+      "itemType": "Polo",
+      "gender": "Mens",
+      "size": "L",
+      "color": "Green",
+      "condition": "Excellent",
+      "sku": "99902",
+      "title": "Peter Millar Mens Polo L Green Summer Comfort Golf Stretch",
+      "niftyDraftId": "canary-dup-b",
+      "pageUrl": "https://app.nifty.ai/inventory/edit/00000000-0000-4000-8000-canary00000b",
+      "ebayPrice": 39,
+      "poshmarkPrice": 47,
+      "_pricingMethod": "manual-override",
+      "pricingSource": "manual-override",
+      "_canary": true
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "sanity-check",
+  "description": "Minimal generic batch suite — exercises field-positive, sku-unique, and sku-confidence with no pipeline coupling. Used by `canary` in a bare clone and as a starting point for writing your own suite.",
+  "version": "0.1.0",
+  "assertions": [
+    {
+      "id": "ebayPrice-positive",
+      "name": "eBay price is set (> $0)",
+      "type": "field-positive",
+      "level": "error",
+      "params": { "field": "ebayPrice", "name": "eBay price is set (> $0)" }
+    },
+    {
+      "id": "sku-unique",
+      "name": "SKU unique within batch",
+      "type": "sku-unique",
+      "level": "error",
+      "params": {}
+    },
+    {
+      "id": "sku-confidence",
+      "name": "SKU was extracted with high confidence",
+      "type": "sku-confidence",
+      "level": "warn",
+      "params": {}
+    }
+  ]
+}

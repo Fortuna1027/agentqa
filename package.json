@@ -1,0 +1,28 @@
+{
+  "name": "agentqa",
+  "version": "0.1.0",
+  "description": "Trust infrastructure for AI agent outputs — assertion-based QA for agent pipelines",
+  "type": "module",
+  "main": "agentqa.js",
+  "bin": {
+    "agentqa": "./agentqa.js"
+  },
+  "scripts": {
+    "test": "echo 'No bundled test suite in this OSS distribution — self-test the verifier with: node agentqa.js canary' && node agentqa.js canary"
+  },
+  "keywords": [
+    "agentqa",
+    "agent",
+    "ai",
+    "testing",
+    "assertions",
+    "quality-assurance",
+    "llm",
+    "pipeline"
+  ],
+  "author": "Andrew",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

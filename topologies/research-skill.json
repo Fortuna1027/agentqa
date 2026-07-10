@@ -1,0 +1,49 @@
+{
+  "id": "research-skill-v1",
+  "description": "Research skill fan-out — Opus orchestrator + parallel Sonnet workers + adversarial challenge",
+  "capturedAt": "2026-03-28",
+  "nodes": [
+    {
+      "id": "orchestrator",
+      "role": "orchestrator",
+      "model": "claude-opus-4-5",
+      "parentId": null,
+      "meta": { "task": "Decompose query, dispatch workers, synthesize findings" }
+    },
+    {
+      "id": "researcher-1",
+      "role": "researcher",
+      "model": "claude-sonnet-4-5",
+      "parentId": "orchestrator",
+      "meta": { "facet": "core-domain" }
+    },
+    {
+      "id": "researcher-2",
+      "role": "researcher",
+      "model": "claude-sonnet-4-5",
+      "parentId": "orchestrator",
+      "meta": { "facet": "adjacent-domain" }
+    },
+    {
+      "id": "researcher-3",
+      "role": "researcher",
+      "model": "claude-sonnet-4-5",
+      "parentId": "orchestrator",
+      "meta": { "facet": "contrarian-angle" }
+    },
+    {
+      "id": "skeptic",
+      "role": "challenger",
+      "model": "claude-sonnet-4-5",
+      "parentId": "orchestrator",
+      "meta": { "facet": "adversarial-challenge" }
+    },
+    {
+      "id": "fact-checker",
+      "role": "challenger",
+      "model": "claude-sonnet-4-5",
+      "parentId": "orchestrator",
+      "meta": { "facet": "fact-verification" }
+    }
+  ]
+}

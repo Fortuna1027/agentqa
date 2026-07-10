@@ -1,0 +1,17 @@
+{
+  "id": "overloaded-orchestrator",
+  "description": "Test topology — single orchestrator with 9 subordinates (should fail span-of-control)",
+  "capturedAt": "2026-03-28",
+  "nodes": [
+    { "id": "orchestrator", "role": "orchestrator", "parentId": null },
+    { "id": "worker-1", "role": "worker", "parentId": "orchestrator" },
+    { "id": "worker-2", "role": "worker", "parentId": "orchestrator" },
+    { "id": "worker-3", "role": "worker", "parentId": "orchestrator" },
+    { "id": "worker-4", "role": "worker", "parentId": "orchestrator" },
+    { "id": "worker-5", "role": "worker", "parentId": "orchestrator" },
+    { "id": "worker-6", "role": "worker", "parentId": "orchestrator" },
+    { "id": "worker-7", "role": "worker", "parentId": "orchestrator" },
+    { "id": "worker-8", "role": "worker", "parentId": "orchestrator" },
+    { "id": "worker-9", "role": "worker", "parentId": "orchestrator" }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "brand": "Patagonia",
+  "itemType": "Fleece",
+  "gender": "Mens",
+  "size": "L",
+  "color": "Navy",
+  "condition": "Excellent",
+  "title": "Patagonia Mens Fleece L Navy Full Zip Synchilla Outdoor",
+  "niftyDraftId": "canary-sku-undefined",
+  "pageUrl": "https://app.nifty.ai/inventory/edit/00000000-0000-4000-8000-canary000001",
+  "ebayPrice": 45,
+  "poshmarkPrice": 54,
+  "_pricingMethod": "manual-override",
+  "pricingSource": "manual-override",
+  "_canary": true,
+  "_canaryExpect": {
+    "assertion": "sku-confidence",
+    "verdict": "not-evaluated",
+    "suite": "sanity-check"
+  },
+  "_canaryNote": "EXACTLY ONE corruption: the sku key is ABSENT (undefined). Proves fix-plan Task 2 / launch-plan A2: 'SKU extracted with high confidence' must return NOT_EVALUATED on an undefined/null/empty SKU, never pass. This is the exact failure that passed 2,216 items while two SKUs were literally undefined (2026-07-01 review). INVALIDATED IF: the sanity-check suite drops the sku-confidence assertion, or NE semantics change. _pricingMethod manual-override keeps price assertions exempt so the target assertion is the only interesting verdict."
+}

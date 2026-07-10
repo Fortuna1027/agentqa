@@ -1,0 +1,23 @@
+{
+  "brand": "Carhartt",
+  "itemType": "Jacket",
+  "gender": "Mens",
+  "size": "XL",
+  "color": "Brown",
+  "condition": "Good",
+  "sku": "99901",
+  "title": "Carhartt Mens Jacket XL Brown Duck Canvas Workwear Lined",
+  "niftyDraftId": "canary-price-zero",
+  "pageUrl": "https://app.nifty.ai/inventory/edit/00000000-0000-4000-8000-canary000002",
+  "ebayPrice": 0,
+  "poshmarkPrice": 0,
+  "_pricingMethod": "manual-override",
+  "pricingSource": "manual-override",
+  "_canary": true,
+  "_canaryExpect": {
+    "assertion": "field-positive-ebayPrice",
+    "verdict": "fail",
+    "suite": "sanity-check"
+  },
+  "_canaryNote": "EXACTLY ONE corruption: ebayPrice = 0 (a listing that would go live free). 'eBay price is set (> $0)' (assertionId field-positive-ebayPrice \u2014 the handler stamps field-positive-<field>, not the suite def id) must FAIL. INVALIDATED IF: the suite drops the ebayPrice field-positive assertion or the handler's id scheme changes. SKU 99901 is a reserved canary SKU, not a real inventory item."
+}
